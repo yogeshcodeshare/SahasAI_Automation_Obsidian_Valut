@@ -205,6 +205,9 @@ Home index for the vault. Links get added as content is ingested.
 - [[whatsapp-bulk-broadcast-agent]] — Agent 4 Bulk Broadcast: Sheet-approved campaigns, 150 cap, 4 s / 2 min-per-20 pacing, >10% failure stop, 24 h + broadcast_log duplicate guard; tested, not published
 - [[whatsapp-broadcast-template-lessons]] — variables not real names, no placeholder offers, Stop button exact, per-language names
 
+## Social media manager (added 2026-11-19)
+- [[sahas-social-media-manager]] — emerging Claude skill system for the personal brand: manager + 7 skills, Zernio publish behind an approval card, Marathi captions from script
+
 ## WhatsApp Agent Team + AI voice team (added 2026-10-28)
 - [[whatsapp-agent-team-renault]] — the 5 WhatsApp agents + support workflows, the next_action hand-off, hours, go-live order
 - [[whatsapp-review-feedback-agent]] — Agent 5: review request after service, no gating, complaint path → advisor + call list

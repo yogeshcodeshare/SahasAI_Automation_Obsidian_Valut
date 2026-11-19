@@ -42,3 +42,4 @@ Active builds (e.g. GMB Sarathi, WhatsApp automation).
 - [[decision-voice-emergency-calls-never-wait-until-morning]] — #decision: accident/breakdown calls are urgent at any hour; never promise a next-morning call.
 - [[voice-instant-callback-from-whatsapp]] — instant call-back from a WhatsApp request (V-0).
 - [[voice-missed-appointment-rebooking]] — missed-appointment check and rebooking call (V-5).
+- [[sahas-social-media-manager]] — Claude social media manager skills + Social Media workspace (built, not yet publishing).

@@ -35,3 +35,8 @@ Yogesh plans to build a personal brand on short-form video first, and use it to 
 3. **"Fake की Real?" launch** — hook: comment for the file… but does it actually work?
 
 Cadence follows [[sahas-ai-reel-production-plan]]: three reels a week, recorded at weekends.
+
+## Update 2026-11-19 — system and decisions
+- Built the Claude skill system that runs this plan: see [[sahas-social-media-manager]].
+- Publishing: Zernio approved (2 free accounts), Postiz later; nothing goes live without Yogesh's "approved" on the exact card.
+- Real face for main reels; AI avatar only later for extras. v1 adds trend research, competitor ideas (no scraping), weekly analytics and a winning-hooks memory.
