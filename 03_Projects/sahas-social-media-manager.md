@@ -61,3 +61,9 @@ A Claude Code "social media manager" for Yogesh's personal brand. It is built an
 - HyperFrames is not installed yet.
 
 Related: [[personal-brand-content-plan]], [[sahas-ai-social-channel-status]], [[sahas-ai-reel-production-plan]], [[sahas-content-language-conventions]].
+
+## Update 2026-11-28 — tools added and reviewed
+- Installed (global skills): `watch` v0.3.2 local-only, `cinematic-film`, `lemo-opuscar` (code-drawn animated films, for a future animated channel), `earshot` (code SFX), `kokoro-tts` (English-only local voice).
+- Google Flow avatar approved: clean-shaven look, attach "Me" avatar from the asset menu; template in `Social Media/brand/avatar.md`. AI clips stay labelled — Gemini watermark removal declined.
+- Weekly AI-news feeds (16 public RSS sources) wired into `social-research` (`Social Media/research/sources.md`).
+- Full repo verdicts: [[github-repo-review-index]].

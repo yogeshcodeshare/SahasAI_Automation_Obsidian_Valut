@@ -207,6 +207,7 @@ Home index for the vault. Links get added as content is ingested.
 
 ## Social media manager (added 2026-11-19)
 - [[sahas-social-media-manager]] — emerging Claude skill system for the personal brand: manager + 7 skills, Zernio publish behind an approval card, Marathi captions from script
+- [[github-repo-review-index]] — supported index of ~50 GitHub repos reviewed for social/content work: installed, borrowed, later, skipped (and why)
 
 ## WhatsApp Agent Team + AI voice team (added 2026-10-28)
 - [[whatsapp-agent-team-renault]] — the 5 WhatsApp agents + support workflows, the next_action hand-off, hours, go-live order
